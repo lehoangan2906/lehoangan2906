@@ -8,7 +8,6 @@ I'm working on reinforcement learning for humanoid locomotion at VinMotion.
 
 - AI engineer at VinMotion: perceptive locomotion from onboard depth and behavior foundation models for full-size and small humanoids, from simulation to real hardware
 - Co-author of [X-BFM](https://humanoid-research.github.io/x-bfm/), under review at IEEE ICRA
-- Seeking graduate research positions (MS or PhD) starting Fall 2027
 
 **Previously:**
 
