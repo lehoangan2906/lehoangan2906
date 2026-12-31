@@ -1,27 +1,15 @@
-### My greeting!
+### Hi, I'm An!
 
-Hi there! Lê Hoàng An (or Edward Hoang.
+I'm working on reinforcement learning for humanoid locomotion at VinMotion.
 
-Currently, I'm putting my robot passion to the test as a freelancer. This github profile is my space to showcase my projects, explore crazy ideas, and maybe even share some (hopefully impressive) robot dance moves. Who knows, maybe we share a love for AI, learning! So come on in, let's geek out and see where the conversation takes us!
+[Website](https://lehoangan.vercel.app) | [CV](https://lehoangan.vercel.app/cv.pdf) | [LinkedIn](https://www.linkedin.com/in/an-le-hoang/)
 
-Find more about me at: [here](https://lehoangan.vercel.app/)
+**Currently:**
 
+- AI engineer at VinMotion: perceptive locomotion from onboard depth and behavior foundation models for full-size and small humanoids, from simulation to real hardware
+- Co-author of [X-BFM](https://humanoid-research.github.io/x-bfm/), under review at IEEE ICRA
 
---------------------------------------------------------------------------------------------
-#### My profile statistics:
-![GitHub Profile Summary stats](http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=lehoangan2906&theme=dracula)
---------------------------------------------------------------------------------------------
+**Previously:**
 
---------------------------------------------------------------------------------------------
-#### Here's my Github stats:
-![Anurag's GitHub stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=lehoangan2906&theme=dracula)
------------------------------------------------------------------
-
---------------------------------------------------------------------------------------------
-#### And which languages I've been using over the time:
-![Top Langs](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=lehoangan2906&theme=dracula&exclude=JavaScript)
---------------------------------------------------------------------------------------------
-
-
-
-
+- AI engineer intern at Viettel Aerospace Institute, Viettel Group
+- B.Sc. in Computer Science (AI) at FPT University
